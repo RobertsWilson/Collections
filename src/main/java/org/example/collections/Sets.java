@@ -5,6 +5,7 @@ import org.example.model.Auto;
 
 import java.util.HashSet;
 import java.util.Iterator;
+import java.util.LinkedHashSet;
 import java.util.Set;
 
 public class Sets {
@@ -18,7 +19,7 @@ public class Sets {
     Auto auto7 = new Auto("AG124AA", "Rojo", 2024, 25000, "Yaris", Marca.TOYOTA);
 
     //Creos sets
-    Set<Auto> setAutos = new HashSet<Auto>();
+    Set<Auto> setAutos = new LinkedHashSet<Auto>();
 
     //Agrego elementos cpon metodo add
     setAutos.add(auto7);
@@ -30,6 +31,11 @@ public class Sets {
     setAutos.add(auto5);
     setAutos.add(auto6);
     setAutos.add(auto7); //no se agrega por que es repetido
+
+    /*NO SE PUEDE AGREGAR OBJETOS NULL
+    Auto auto8 = null;
+    setAutos.add(auto8);
+     */
 
     mostrarSet(setAutos);
 
