@@ -3,8 +3,7 @@ package org.example.collections;
 import org.example.enums.Marca;
 import org.example.model.Auto;
 
-import java.util.ArrayDeque;
-import java.util.Queue;
+import java.util.*;
 
 public class EjQueue {
   public static void main(String[] args) {
@@ -16,7 +15,7 @@ public class EjQueue {
     Auto auto6 = new Auto("AA123NN", "Gris", 2020, 150000, "Corolla", Marca.TOYOTA);
     Auto auto7 = new Auto("AG124AA", "Rojo", 2024, 25000, "Yaris", Marca.TOYOTA);
 
-    ArrayDeque<Auto> queueAutos = new ArrayDeque<>();
+    PriorityQueue<Auto> queueAutos = new PriorityQueue<>(Collections.reverseOrder());
     //para agregar elementod uso add(collections)
     queueAutos.add(auto1);
 
@@ -26,12 +25,16 @@ public class EjQueue {
     queueAutos.offer(auto3);
     queueAutos.offer(auto4);
 
-    //para agregar elementos al principio de la cola
+    /*para agregar elementos al principio de la cola
     queueAutos.offerFirst(auto5);
     queueAutos.offerFirst(auto6);
 
-    //para agregar elementos al final de la cola
+     */
+
+    /*para agregar elementos al final de la cola
     queueAutos.offerLast(auto7);
+
+     */
 
     //Auto auto8 = null
     //NO SE PIUEDEN AGREGAR OBJETOS NULL
@@ -41,9 +44,9 @@ public class EjQueue {
     System.out.println("Element:" + queueAutos.element().toString());
 
     System.out.println("Peek:" + queueAutos.peek().toString());
-    System.out.println("Peek Primero:" + queueAutos.peekFirst().toString());
+    /*System.out.println("Peek Primero:" + queueAutos.peekFirst().toString());
     System.out.println("Peek Segundo:" + queueAutos.peekLast().toString());
-
+     */
     //El ´primero que se agrego es el primero que se elimina
     while (!queueAutos.isEmpty()){
       //poll saca elementos de la cola

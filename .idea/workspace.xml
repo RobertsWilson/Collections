@@ -4,11 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f0712e0d-8b04-4e08-9c54-eddc219e42f0" name="Changes" comment="Collections">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/collections/EjQueue.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/collections/EjTreeSet.java" afterDir="false" />
+    <list default="true" id="f0712e0d-8b04-4e08-9c54-eddc219e42f0" name="Changes" comment="Queue">
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/collections/EjMaps.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/collections/Sets.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/collections/Sets.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/collections/EjQueue.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/collections/EjQueue.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -68,11 +68,19 @@
       <option name="project" value="LOCAL" />
       <updated>1754523740349</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Queue">
+      <created>1754609297120</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1754609297121</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Collections" />
-    <option name="LAST_COMMIT_MESSAGE" value="Collections" />
+    <MESSAGE value="Queue" />
+    <option name="LAST_COMMIT_MESSAGE" value="Queue" />
   </component>
 </project>
